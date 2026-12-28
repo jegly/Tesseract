@@ -15,7 +15,7 @@ tesseract-proto = { workspace = true, features = ["client"] }
 clap = { workspace = true }
 anyhow = { workspace = true }
 serde_json = { workspace = true }
-rpassword = "7"
+rpassword = "8"
 zeroize = { workspace = true }
 rustix = { workspace = true }
 hex = { workspace = true }
